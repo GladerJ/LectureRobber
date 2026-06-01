@@ -1,0 +1,12 @@
+[project]
+name = "lecturerobber"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "PyQt5>=5.15.11",
+    "PyQt5-Qt5==5.15.2",
+    "PyQtWebEngine>=5.15.7",
+    "PyQtWebEngine-Qt5==5.15.2",
+]
